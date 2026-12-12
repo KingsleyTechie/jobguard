@@ -1,0 +1,14 @@
+services:
+  jobguard:
+    build: .
+    image: jobguard:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - JOBGUARD_MODEL=${JOBGUARD_MODEL:-Laskenta/jobguard-distilbert}
+    volumes:
+      - hf-cache:/models/hf
+    restart: unless-stopped
+
+volumes:
+  hf-cache:

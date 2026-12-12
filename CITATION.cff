@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or model, please cite it as below."
+title: "JobGuard: Job Offer Category Detection System Using DistilBERT"
+type: software
+authors:
+  - family-names: Ugwumba
+    given-names: Nnaemeka Kingsley
+    email: jolicity2021@gmail.com
+    affiliation: "Department of Computer Science, University of Port Harcourt"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/KingsleyTechie/jobguard"
+keywords:
+  - job scam detection
+  - recruitment fraud
+  - DistilBERT
+  - text classification
+preferred-citation:
+  type: thesis
+  thesis-type: "MSc thesis"
+  title: "Job Offer Category Detection System Using DistilBERT"
+  authors:
+    - family-names: Ugwumba
+      given-names: Nnaemeka Kingsley
+  institution:
+    name: "Department of Computer Science, University of Port Harcourt"
+  year: 2026

@@ -1,0 +1,36 @@
+# Model weights and data live outside git (Hugging Face Hub / your own disk)
+/models/
+/data/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.npy
+*_hub/
+results/eval/
+results/baselines/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env

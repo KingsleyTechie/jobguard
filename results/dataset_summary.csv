@@ -1,0 +1,9 @@
+stage,real,fake,invalid,total
+EMSCAD (usable rows),,,,17766
+DIFRAUD (usable rows),,,,17879
+invalid_synthetic.csv,,,,2891
+combined after de-duplication,30269,1390,2666,34325
+balanced,3000,3000,3000,9000
+train split,,,,6299
+validation split,,,,1351
+test split,,,,1350

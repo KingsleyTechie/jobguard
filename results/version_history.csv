@@ -1,0 +1,4 @@
+version,notebook,test_accuracy,notes
+v1,notebooks/history/v1_distilbert_job_offer_classification.ipynb,0.9889,first complete pipeline
+v2,notebooks/history/v2_distilbert_job_offer_classification.ipynb,0.9874,same pipeline rerun
+v3 (extended),notebooks/distilbert_job_offer_classification.ipynb,0.9889,adds scam lexicon; SHAP; BiLSTM and BiRNN baselines; complexity analysis

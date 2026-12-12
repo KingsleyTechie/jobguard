@@ -1,0 +1,7 @@
+model,class,precision,recall,f1,support
+BiLSTM,Fake,0.98,0.98,0.98,450
+BiLSTM,Invalid,1.00,1.00,1.00,450
+BiLSTM,Real,0.98,0.97,0.98,450
+BiRNN,Fake,0.97,0.94,0.96,450
+BiRNN,Invalid,1.00,1.00,1.00,450
+BiRNN,Real,0.95,0.97,0.96,450

@@ -1,0 +1,26 @@
+{
+  "model": "distilbert-base-uncased fine-tuned (JobGuard)",
+  "protocol": "notebook: balance to 3,000 per class, then 70/15/15 stratified split, seed 42",
+  "splits": {"train": 6299, "val": 1351, "test": 1350},
+  "labels": ["Fake", "Invalid", "Real"],
+  "test": {
+    "accuracy": 0.9889,
+    "balanced_accuracy": 0.9889,
+    "per_class": {
+      "Fake":    {"precision": 0.97, "recall": 1.00, "f1": 0.98, "auc": 0.999},
+      "Invalid": {"precision": 1.00, "recall": 1.00, "f1": 1.00, "auc": 1.000},
+      "Real":    {"precision": 1.00, "recall": 0.97, "f1": 0.98, "auc": 0.999}
+    }
+  },
+  "training_history": [
+    {"epoch": 1, "val_accuracy": 0.9578, "val_loss": 0.1353},
+    {"epoch": 2, "val_accuracy": 0.9756, "val_loss": 0.0899},
+    {"epoch": 3, "val_accuracy": 0.9882, "val_loss": 0.0539},
+    {"epoch": 4, "val_accuracy": 0.9904, "val_loss": 0.0514}
+  ],
+  "training_seconds": 686,
+  "hardware": "Kaggle, NVIDIA Tesla T4",
+  "model_size_mb": 255,
+  "parameters": 66955779,
+  "inference_ms_per_posting_t4": "9 to 12"
+}

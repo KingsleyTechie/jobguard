@@ -1,0 +1,4 @@
+class,mean_scam_phrase_hits_per_posting
+Real,0.0063
+Fake,0.0209
+Invalid,0.0083

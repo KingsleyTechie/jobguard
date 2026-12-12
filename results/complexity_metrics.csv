@@ -1,0 +1,8 @@
+metric,distilbert_this_model,bert_base_reference
+model_size_mb,255,440
+inference_ms_100_words,12.25,~15.00
+inference_ms_500_words,8.94,~18.00
+inference_ms_1000_words,9.25,~22.00
+mean_training_s_per_epoch,171,~300
+total_training_s,686,~900
+parameters_millions,67.0,110.0

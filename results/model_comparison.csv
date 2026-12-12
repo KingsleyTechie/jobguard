@@ -1,0 +1,4 @@
+model,test_accuracy,parameters_millions,size_mb,train_seconds
+DistilBERT (JobGuard),0.9889,67.0,255.0,686
+BiLSTM,0.9844,2.82,10.8,15.4
+BiRNN,0.9704,2.63,10.0,11.8
